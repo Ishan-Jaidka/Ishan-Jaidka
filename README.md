@@ -1,36 +1,18 @@
-### Hi there, I'm Ishan. 👋
-----
+### Hey, I'm Ishan! 👋
 
-I'm a Seattle-based software engineer with a passion for crafting code and pushing the boundaries of technology.
+I'm a software engineer based in Seattle. I currently work at Microsoft, building automation and AI-powered tooling for sovereign clouds. Before that, I spent a couple of years building software for robots.
 
-When I'm not immersed in the world of software, you can find me pursuing a multitude of hobbies:
-- 🔧 Working on cars
-- 🎿 Skiing 
-- 🌄 Hiking 
-- 🚵 Mountain biking
-- 🥟 Cooking
-- ☕ Roasting, brewing, and drinking coffee
-- 💻 Learning about new technologies
+I like building things, figuring out how things work, and automating things that probably didn't need to be automated in the first place.
 
-Excited to collaborate, innovate, and code my way through new projects. Let's connect and build something amazing together!
+A couple of my side projects:
+- [Quieter Cities](https://quietercities.org) — Helping communities tackle noise pollution through civic engagement.
+- [Ski DIN Calculator](https://github.com/Ishan-Jaidka/Ski-Din-Calculator-Android-App) — A little project that turned into an app with over 4,000 downloads.
 
-----
+When I'm not writing code, I'm usually:
+- 🎿 Skiing or hiking somewhere in the PNW
+- 🔧 Tinkering with hardware, electronics, and home automation
+- 🖨️ 3D printing solutions to unnecessarily specific problems
+- 🥟 Experimenting in the kitchen
+- ☕ Enjoying a good cup of coffee
 
-[<img src="linkedin.png" alt="LinkedIn" height=40 />](https://www.linkedin.com/in/ishanjaidka/)
-
-
-
-<!--
-**Ishan-Jaidka/Ishan-Jaidka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Website](https://ishan.jaidka.dev) · [LinkedIn](https://www.linkedin.com/in/ishanjaidka/)
